@@ -1,0 +1,14 @@
+# Dominio vryface.com: la portada abre la página de la app
+https://vryface.com/ /app.html 302!
+https://www.vryface.com/ /app.html 302!
+https://vryface.com/index.html /app.html 302!
+https://www.vryface.com/index.html /app.html 302!
+
+# Tiendas de aplicaciones
+/android https://play.google.com/store/apps/details?id=com.vrytify.app 302
+/ios https://testflight.apple.com/v1/invite/963dcfc7b0784a4da8ed2fb70d367b759eeb42c93f344615b1522e7a4dfbf496194f66e09?ct=6V9LXJR3A6&advp=10000&platform=ios 302
+
+# Páginas con ruta limpia
+/eventos/:id /evento.html?id=:id 200
+/stripe/retour /stripe-retour.html 200
+/stripe/refresh /stripe-refresh.html 200
